@@ -1,0 +1,68 @@
+====================================================================
+CONFIDENTIAL DATA - FICTIONAL SAMPLE ONLY
+====================================================================
+DISCLAIMER: All data below is 100% fictional, generated for testing
+purposes (DLP rules, masking routines, defensive-security labs).
+Any resemblance to real persons is purely coincidental.
+DO NOT USE IN PRODUCTION.
+====================================================================
+
+--- PERSONAL IDENTIFICATION ---
+Full Name          : Jonathan A. Whitfield
+Date of Birth      : March 14, 1985
+Place of Birth     : Springfield, Illinois, USA
+Nationality        : American
+Gender             : Male
+Marital Status     : Married
+Mother's Maiden    : Eleanor R. Caldwell
+SSN (fictional)    : 046-55-2917
+Driver's License   : IL-DL-8837461 (expires 03/14/2030)
+Passport Number    : P8837461X (expires 11/02/2029)
+Tax ID / EIN       : 47-3920184
+
+--- CONTACT INFORMATION ---
+Personal Email     : jonathan.whitfield@example.com
+Work Email         : j.whitfield@acme-fictitious-corp.example
+Phone (Mobile)     : +1 (217) 555-0142
+Phone (Office)     : +1 (312) 555-0198 ext. 4471
+Emergency Contact  : Maria Whitfield (spouse), +1 (217) 555-0177
+
+--- ADDRESS ---
+Home Address       : 4827 Maplewood Drive, Apt 3B
+City / State / ZIP : Springfield, IL 62704, USA
+Mailing Address    : P.O. Box 1138, Springfield, IL 62705
+
+--- EMPLOYMENT ---
+Employer           : Acme Fictitious Corp.
+Job Title          : Senior Systems Analyst
+Employee ID        : ACME-00427
+Work Location      : Chicago, IL (Building C, Floor 9)
+Annual Salary      : USD 118,500.00 (gross)
+Start Date         : June 1, 2019
+Supervisor         : Rebecca Thornton
+
+--- FINANCIAL (ALL FICTIONAL) ---
+Bank               : First Fictitious National Bank
+Checking Account   : ****-****-7731 (routing 071000288)
+Savings Account    : ****-****-4402
+Credit Card        : 4111 1111 1111 1111 (Visa test number)
+Card Holder        : JONATHAN A WHITFIELD
+Card Expiry        : 08/29   CVV: 123
+Loan Balance       : USD 24,310.55 (auto loan, 4.9% APR)
+
+--- VEHICLE ---
+Make / Model       : 2022 Fictional Motors Falcon GT
+License Plate      : IL 8JKD221
+VIN (fictional)    : 1FA6P8CF5N5123456
+Insurance Policy   : STATE-FARM-FAKE-99231
+
+--- MEDICAL (FICTIONAL) ---
+Primary Physician  : Dr. Alan Kowalski
+Insurance Provider : MediTrust Fictitious Health, Member ID MTF-558-201
+Allergies          : Penicillin, shellfish
+Blood Type         : O+
+
+--- CLASSIFICATION ---
+Data Sensitivity   : CONFIDENTIAL (simulated)
+Retained for       : Testing only - safe to delete at any time
+====================================================================
