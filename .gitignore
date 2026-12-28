@@ -1,4 +1,7 @@
 key.key
 ransomware-simulation-backup/
 test_files_backup/
+keylogger-simulation/backup/
+keylogger-simulation-backup/
+log.txt
 .venv/

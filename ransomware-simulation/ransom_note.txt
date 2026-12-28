@@ -1,0 +1,33 @@
+====================================================================
+ SIMULATED RANSOM NOTE — EDUCATIONAL LAB ONLY
+====================================================================
+
+Your files in the "test_files" directory have been encrypted by the
+Defensive Security Lab ransomware simulation.
+
+THIS IS A SIMULATION. Nothing of value was damaged, no real data was
+touched, and NO PAYMENT IS REQUESTED.
+
+What happened
+-------------
+The simulation replaced the contents of the sample files with Fernet
+ciphertext while keeping their original names and extensions.
+
+How to recover
+--------------
+This lab is reversible:
+
+1. Open a terminal in the "ransomware-simulation" directory.
+2. Run "python3 decrypt.py".
+3. Enter "key.key" when prompted for the path to key.key.
+
+Rules
+-----
+- Use only fictional data in an isolated VM or sandbox.
+- Never run this code on devices, accounts or networks you do not own.
+- The key is local and must never be committed to Git.
+- Real ransomware does not provide a working local key; recovery depends
+  on offline backups, segmentation and incident response.
+
+Defensive Security Lab — portfolio study by Brenda Tavares.
+====================================================================
